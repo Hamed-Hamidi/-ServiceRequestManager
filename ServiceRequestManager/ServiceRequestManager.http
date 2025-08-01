@@ -1,0 +1,6 @@
+@ServiceRequestManager_HostAddress = http://localhost:5039
+
+GET {{ServiceRequestManager_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
